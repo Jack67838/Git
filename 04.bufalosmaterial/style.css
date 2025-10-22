@@ -1,0 +1,60 @@
+body{
+    background-image: url(images/siteBackground.jpg);
+    margin: 0px
+}
+nav{
+    background-color: black;
+}
+nav ul{
+    margin-top: 0px;
+    list-style: none;
+    display: flex;
+    color: white;
+    justify-content: space-evenly;
+}
+nav ul li{
+    padding: 10px;
+}
+nav ul li:hover{
+    background-color: lightblue;
+}
+header{
+    margin: 0px 30px 0px 30px;
+}
+header h1{
+    margin-bottom: 0;
+}
+div{
+    margin: 0px 25px 0px 25px;
+    display: flex;
+    justify-content: space-evenly;
+}
+div aside{
+    width: 20%;
+    padding-right: 30px;
+    border-right: solid lightgray 1px;
+}
+div aside ul li{
+    border-bottom: dotted 1px;
+}
+div main{
+    width: 65%;
+}
+div main p strong{
+    color: blue;
+}
+div main p.izquierda{
+    display: flex;
+    justify-content: space-between;
+}
+div aside section ul{
+    list-style: none;
+    padding-left: 0px;
+}
+footer{
+    background-color: lightgray;
+    padding: 20px 10px 20px 10px;
+}
+footer p{
+    margin-left: 40px;
+}
